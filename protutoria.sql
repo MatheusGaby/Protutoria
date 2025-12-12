@@ -1,0 +1,12 @@
+CREATE DATABASE Protutoria;
+
+USE Protutoria;
+
+CREATE TABLE IF NOT EXISTS professores (
+    id INT NOT NULL PRIMARY KEY,
+    matricula VARCHAR(20) NOT NULL,
+    nome VARCHAR(100) NOT NULL,
+    disciplina VARCHAR(100) NOT NULL
+);
+
+SHOW TABLES;
